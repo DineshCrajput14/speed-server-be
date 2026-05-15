@@ -1,0 +1,166 @@
+[
+  { "table": "tbDistrict", "column": "districtID" },
+  { "table": "tbDistrict", "column": "DistrictName" },
+  { "table": "tbDistrict", "column": "StateID" },
+  { "table": "tbLedgerCategories", "column": "categoryID" },
+  { "table": "tbLedgerCategories", "column": "CategoryName" },
+   { "table": "tbLedgerCity", "column": "ledgerCityID" },
+   { "table": "tbLedgerCity", "column": "RouteID" },
+   { "table": "tbLedgerCity", "column": "LedgerCityName" },
+   { "table": "tbLedgerCity", "column": "LedgerCityPIN" },
+   { "table": "tbLedgerCity", "column": "DistrictID" },
+   { "table": "tbLedgerGroups", "column": "groupID" },
+   { "table": "tbLedgerGroups", "column": "GroupName" },
+   { "table": "tbLedgerGroups", "column": "GroupDesc" },
+   { "table": "tbLedgerGroups", "column": "ParentID" },
+   { "table": "tbLedgerGroups", "column": "CategoryID" },
+   { "table": "tbLedgerGroups", "column": "Protected" },
+   { "table": "tbLedgerMode", "column": "ledgerModeID" },
+   { "table": "tbLedgerMode", "column": "LedgerMode" },
+    { "table": "tbLedgers", "column": "ledgerID" },
+   { "table": "tbLedgers", "column": "LedgerMode" },
+   { "table": "tbLedgers", "column": "LedgerName" },
+   { "table": "tbLedgers", "column": "Address1" },
+   { "table": "tbLedgers", "column": "LedgerStatusID" },
+   { "table": "tbLedgers", "column": "GSTNO" },
+   { "table": "tbLedgers", "column": "City" },
+   { "table": "tbLedgers", "column": "OpeningAmt" },
+   { "table": "tbLedgers", "column": "ModeID" },
+   { "table": "tbLedgers", "column": "Enabled" },
+   { "table": "tbLedgers", "column": "ParentID" },
+   { "table": "tbLedgers", "column": "PrintName" },
+   { "table": "tbLedgers", "column": "Address2" },
+   { "table": "tbLedgers", "column": "Address3" },
+   { "table": "tbLedgers", "column": "ContactPersonName" },
+   { "table": "tbLedgers", "column": "state" },
+   { "table": "tbLedgers", "column": "district" },
+   { "table": "tbLedgers", "column": "Mobile" },
+   { "table": "tbLedgers", "column": "Phone" },
+   { "table": "tbLedgers", "column": "Email" },
+   { "table": "tbLedgers", "column": "TIN" },
+   { "table": "tbLedgers", "column": "PAN" },
+   { "table": "tbLedgers", "column": "TransactionModeID" },
+   { "table": "tbLedgers", "column": "SACCode" },
+   { "table": "tbLedgers", "column": "AdharCardNo" },
+   { "table": "tbLedgers", "column": "IFSCCode" },
+   { "table": "tbLedgers", "column": "Disabled" },
+   { "table": "tbLedgers", "column": "Protected" },
+   { "table": "tbLedgers", "column": "BankAcctNo" },
+   { "table": "tbLedgers", "column": "AccountBranch"},
+
+   
+   { "table": "tbLedgerStatus", "column": "ledgerStatusID" },
+   { "table": "tbLedgerStatus", "column": "LedgerStatus" },
+
+
+   { "table": "tbNumberType", "column": "numberTypeID" },
+   { "table": "tbNumberType", "column": "NumberType" },
+
+
+   { "table": "tbReNumberType", "column": "reNumberTypeID" },
+   { "table": "tbReNumberType", "column": "ReNumberType"},
+
+
+  { "table": "tbStates", "column": "stateID" },
+  { "table": "tbStates", "column": "StateName"},
+  { "table": "tbStates", "column": "StateCode" },
+  { "table": "tbStates", "column": "CountryID"},
+  { "table": "tbUsers", "column": "userID" },
+  { "table": "tbUsers", "column": "UserName"},
+  { "table": "tbUsers", "column": "Pwd" },
+  { "table": "tbUsers", "column": "Enabled"},
+  { "table": "tbUsers", "column": "otherName" },
+  { "table": "tbVoucherDetail", "column": "voucherDetailID"},
+  { "table": "tbVoucherDetail", "column": "VoucherID"},
+  { "table": "tbVoucherDetail", "column": "LedgerNo"},
+  { "table": "tbVoucherDetail", "column": "LedgerID"},
+  { "table": "tbVoucherDetail", "column": "Amount"},
+  { "table": "tbVoucherDetail", "column": "AcctType"},
+  { "table": "tbVoucherDetail", "column": "ShNarration"},
+  { "table": "tbVoucherDetail", "column": "TrnTypeID"},
+  { "table": "tbVoucherMaster", "column": "voucherTypeID"},
+  { "table": "tbVoucherMaster", "column": "VoucherName"},
+  { "table": "tbVoucherMaster", "column": "PrintName"},
+  { "table": "tbVoucherMaster", "column": "orderNo"},
+  { "table": "tbVoucherMaster", "column": "isActive"},
+
+
+  
+  { "table": "tbVouchers", "column": "voucherID"},
+  { "table": "tbVouchers", "column": "SeriesID"},
+  { "table": "tbVouchers", "column": "VoucherNo"},
+  { "table": "tbVouchers", "column": "VoucherDate"},
+  { "table": "tbVouchers", "column": "VoucherTypeID"},
+  { "table": "tbVouchers", "column": "Posted"},
+  { "table": "tbVouchers", "column": "Deleted"},
+  { "table": "tbVouchers", "column": "Narration1"},
+  { "table": "tbVouchers", "column": "Narration2"},
+  { "table": "tbVouchers", "column": "SalesmanID"},
+  { "table": "tbVouchers", "column": "AuditTypeID"},
+  { "table": "tbVouchers", "column": "NewUserID"},
+  { "table": "tbVouchers", "column": "NewDate"},
+  { "table": "tbVouchers", "column": "EditUserID"},
+  { "table": "tbVouchers", "column": "EditDate"},
+  { "table": "tbVouchers", "column": "BrokerID"},
+
+  { "table": "tbVouchers", "column": "VoucherNoNum"},
+  { "table": "tbVouchers", "column": "DeleteUserID"},
+  { "table": "tbVouchers", "column": "DeleteDate"},
+  { "table": "tbVouchers", "column": "NewAmount"},
+  { "table": "tbVouchers", "column": "OldAmount"},
+  { "table": "tbVouchers", "column": "GSTNatureID"},
+  { "table": "tbVouchers", "column": "Vchecked"},
+
+  { "table": "tbVoucherSeries", "column": "voucherSeriesID"},
+  { "table": "tbVoucherSeries", "column": "VSName"},
+  { "table": "tbVoucherSeries", "column": "VoucherTypeID"},
+  { "table": "tbVoucherSeries", "column": "LastEntryDate"},
+  { "table": "tbVoucherSeries", "column": "NumberingTypeID"},
+  { "table": "tbVoucherSeries", "column": "VPrefix"},
+  { "table": "tbVoucherSeries", "column": "VSuffix"},
+  { "table": "tbVoucherSeries", "column": "VStart"},
+
+  { "table": "tbVoucherSeries", "column": "ReNumberingID"},
+  { "table": "tbVoucherSeries", "column": "VoucherSeriesGroupID"},
+  { "table": "tbVoucherSeries", "column": "ActiveSeries"},
+
+  { "table": "CityMaster", "column": "cityID"},
+  { "table": "CityMaster", "column": "CityName"},
+  
+  { "table": "tbCast", "column": "castID"},
+  { "table": "tbCast", "column": "CastName"},
+  
+
+  
+  { "table": "tbCompany", "column": "CompanyID"},
+  { "table": "tbCompany", "column": "CompanyName"},
+  { "table": "tbCompany", "column": "PrintName"},
+  { "table": "tbCompany", "column": "Address1"},
+  { "table": "tbCompany", "column": "Address2"},
+  { "table": "tbCompany", "column": "Address3"},
+  { "table": "tbCompany", "column": "City"},
+  { "table": "tbCompany", "column": "State"},
+  { "table": "tbCompany", "column": "StartDate"},
+  { "table": "tbCompany", "column": "CountryID"},
+  
+
+  { "table": "tbCountryList", "column": "CountryID"},
+  { "table": "tbCountryList", "column": "VCountryName"},
+  { "table": "tbCountryList", "column": "CurrencySymbol"},
+  { "table": "tbCountryList", "column": "CurrencyName"},
+  { "table": "tbCountryList", "column": "CurrencySubName"},
+  { "table": "tbCountryList", "column": "CurrencyDecimalPoints"},
+
+
+  { "table": "tbUsers", "column": "UserID"},
+  { "table": "tbUsers", "column": "UserName"},
+  { "table": "tbUsers", "column": "Pwd"},
+  { "table": "tbUsers", "column": "Enabled"}
+
+
+//    EXEC sp_rename 'tbEIMSStudentCity.cityID', 'cityId', 'COLUMN';
+//  EXEC sp_rename 'tbEIMSStudentCity.CityName', 'cityName', 'COLUMN';
+
+
+
+]
