@@ -9,6 +9,7 @@ const TOKEN_EXPIRY = "1h";
 
 console.log("authRoutes Loaded");
 
+console.log('connectto -1',isMySQL);
 
 router.get("/test", (req, res) => {
   res.json({
@@ -17,7 +18,10 @@ router.get("/test", (req, res) => {
   });
 });
 
+
+console.log('connectto -2',isMySQL);
 router.post("/login", async (req, res) => {
+  console.log('connectto -3',isMySQL);
   const { companyId, userName, password } = req.body;
 
   if (!companyId || !userName || !password) {
@@ -26,6 +30,7 @@ router.post("/login", async (req, res) => {
     });
   }
 
+console.log('connectto -4',isMySQL);
   if (!process.env.ACCESS_TOKEN_SECRET) {
     return res.status(500).json({
       msg: "Server configuration error: JWT secret missing.",
@@ -37,6 +42,7 @@ router.post("/login", async (req, res) => {
 
   try {
     // ---------- MYSQL ----------
+    
     if (isMySQL) {
       const mysql = require("mysql2/promise");
       pool = await mysql.createPool(config);
