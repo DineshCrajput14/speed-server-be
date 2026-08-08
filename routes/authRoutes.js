@@ -7,6 +7,16 @@ const router = express.Router();
 
 const TOKEN_EXPIRY = "1h";
 
+console.log("authRoutes Loaded");
+
+
+router.get("/test", (req, res) => {
+  res.json({
+    success: true,
+    message: "Auth Route Working"
+  });
+});
+
 router.post("/login", async (req, res) => {
   const { companyId, userName, password } = req.body;
 
@@ -87,6 +97,8 @@ router.post("/login", async (req, res) => {
     }
   }
 });
+
+
 
 router.get(
   "/companies/:id",

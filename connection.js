@@ -25,10 +25,23 @@ if (isMySQL) {
     return mysqlDefaultPool;
   })();
 } else {
+
+  console.log({
+  server: process.env.MSSQL_SERVER,
+  port: process.env.MSSQL_PORT,
+  user: process.env.MSSQL_USER,
+  db: process.env.DB_DATABASE
+});
   poolPromise = new sql.ConnectionPool({
     user: process.env.MSSQL_USER,
     password: process.env.MSSQL_PASSWORD,
     server: process.env.MSSQL_SERVER.split("\\")[0],
+
+  // NEW if pot is available from .env file
+  port: process.env.MSSQL_PORT
+    ? parseInt(process.env.MSSQL_PORT, 10)
+    : undefined,
+
     database: process.env.DB_DATABASE,
     options: {
       encrypt: process.env.MSSQL_ENCRYPT === "true",
@@ -46,6 +59,7 @@ if (isMySQL) {
     })
     .catch((err) => {
       console.error(" Database connection failed:", err.message);
+      
       process.exit(1);
     });
 }
