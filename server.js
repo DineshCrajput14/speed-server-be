@@ -36,5 +36,14 @@ app.use("/api/vouchers", vouchers);
 app.use("/api/voucherSeries", voucherSeries);
 app.use("/api/reports", reports);
 
+app.get("/test", (req, res) => {
+  res.send("Main Server Route");
+});
 
+app.use("/auth", (req, res, next) => {
+  console.log("Auth middleware hit:", req.method, req.originalUrl);
+  next();
+});
+
+app.use("/auth", authRoutes);
 module.exports = app;
