@@ -5,7 +5,7 @@ const isMySQL = process.env.DB_TYPE === "mysql";
 // const isMySQL = process.env.DB_TYPE === "msysql";
 let poolPromise;
 let mysqlDefaultPool = null;
-
+// console.log('ddata connected',process.env.DB_TYPE)
 if (isMySQL) {
   mysqlDefaultPool = mysql.createPool({
     host: process.env.MYSQL_HOST,
